@@ -31,11 +31,16 @@ If CLAUDE.md, GEMINI.md, or AGENTS.md says "don't use TDD" and a skill says "alw
 
 **In Gemini CLI:** Skills activate via the `activate_skill` tool. Gemini loads skill metadata at session start and activates the full content on demand.
 
+**In pi coding agent:** Use the `read` tool on the skill's `SKILL.md` file. pi discovers skills from the `SKILL.md` files in your skills directory at session start.
+
 **In other environments:** Check your platform's documentation for how skills are loaded.
 
 ## Platform Adaptation
 
-Skills use Claude Code tool names. Non-CC platforms: see `references/codex-tools.md` (Codex) for tool equivalents. Gemini CLI users get the tool mapping loaded automatically via GEMINI.md.
+Skills use Claude Code tool names. Non-CC platforms:
+- **Codex:** see `references/codex-tools.md`
+- **Gemini CLI:** tool mapping loaded automatically via GEMINI.md
+- **pi coding agent:** see `references/pi-tools.md`
 
 # Using Skills
 
